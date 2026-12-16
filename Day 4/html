@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    
+    <title>Image</title>
+    
+  </head>
+  <body>
+    <a href="deblessedbenedicta@hmail.com"target="_blank">
+      <Img src="https://images.pexels.com/photos/14822510/pexels-photo-14822510.jpeg"alt="A working Network Frontend Developer"Width="300"height="200"loading="Lazy"title="Frontend Developer">
+    </a>
+
+    
+  </body>
+</html>
