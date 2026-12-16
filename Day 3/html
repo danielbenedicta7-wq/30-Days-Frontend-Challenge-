@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact|My Mini Web</title>
+  </head>
+  <body>
+    <header>
+      <h1 align="center"> Benedicta's Page</h1>
+      <h3>Contact Me</h3>
+      <nav>
+        <a href="..../index.html">Home page</a>
+        <a href="....../About.html">About</a>
+        <a href="Contact.html">Contact</a>
+        
+      </nav>
+    </header>
+    <main>
+      <h3>Get in touch</h3>
+    <p> You can reach us through the following channel at any time!</p>
+      <ul>
+        <li> Email:
+          <a href="Mail to:deblessedbenedicta@gmail.com">Send Me An Email</a>
+         
+        <li> Phone:
+            <a href="Tel:+2348108431977">Call Me</a>
+  <p>You can also return to the;</p> 
+          <a href="..../index.html">Home page</a>
+          
+        </li>
+      </ul>
+    </main>
+    <footer>
+      <p>&Copy.2026MyMiniWebsite</p>
+    </footer>
+
+    
+  </body>
+</html>
