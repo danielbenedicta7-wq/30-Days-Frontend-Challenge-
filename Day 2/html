@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benedicta Ezele</title>
+  </head>
+  <body>
+    <h2 align="center"> My favorite Things</h2>
+
+    <hr>
+    <p><em>My favorite things are innumerable</em> because as i grew up i dropped some things i liked then and liked some other new things, here are some of the things;
+    </p>
+    <hr>
+    <h2>My Hobbies</h2>
+    <p><strong>My hobbies defines my personalities</strong>, let me give <em>a list of some of the things i choose as hobbies!</em> </p>
+
+    <!.....unoredered list>
+
+    <ul>
+      <li>Listening to good music and travelling</li>
+      <li>Cooking</li>
+      <li>Studing and teaching</li>
+      <li>Watching educational movies and documentaries</li>
+    </ul>
+    <hr>
+    <h2> My Favorite Food</h2>
+    <p><mark>When it comes to food</mark> i am selective but not a picky eater. <em>i specially love my Nigeria tasty and spicy delicacies</em>, here are some of the list;</p>
+
+    <!......Nested list......>
+
+    <Ul>
+      
+      <li>Rice:
+        <ul>
+          
+        <li> Jollof rice
+          
+          <li> Fried rice
+            
+            <li> Banga and coconut rice
+              <li> White rice </li>
+        
+    </ul>
+
+        
+        <li>Soup with Swallow:
+          
+          <ul>
+            <li>Egusi with semo
+              <li>Ogbono with soft fufu/semo
+                <li>Banga and pepper soup with starch
+                  <li>Black soup with soft fufu/semo
+                    <li> Vegetable soup with semo/soft fufu</li>
+          </ul>
+
+          <li> Others:
+            
+            <ul>
+              <li>Speghetti
+              <li> Beans with fried plantain and so on</li>
+            </ul>
+
+            <hr>
+            <h2>Goals</h2>
+            <p><em>your goals is like your purpose in Life,</em> you keep pushing even when you don't see anything working yet or when faced with <strong>different challenges of life</strong>.Below are few list of my aspiration;</p>
+
+            <!.....Oredered list.....>
+
+            <ol>
+              <li>Self motivation no matter the outcome.
+            <li>Focus on Tech skill and improve my skills on a daily basis by indulging in research  to become a future reference.
+            <li> To become a role model to the upcoming generation in the tech world and to become an employer of labor. </li>
+            </ol>
+          
+            
+    
+    
+  </body>
+</html>
