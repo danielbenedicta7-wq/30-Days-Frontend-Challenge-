@@ -1,0 +1,29 @@
+▸
+▾
+▾
+▾
+▾
+body{…}
+h1 
+  color: #1a3a5a;
+}
+/* GROUP - All headers together */
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+}
+
+/* Each header, different colour */
+h1 {
+  color: #6d28d9; /* Purple for your name */
+  text-align: center;
+}
+
+h2 {
+  color: #2563eb; /* Blue for big sections like About Myself */
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: #059669; /* Green for small sections like Goals, Education */
+}
