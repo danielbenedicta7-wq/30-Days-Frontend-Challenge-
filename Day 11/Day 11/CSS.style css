@@ -1,0 +1,46 @@
+/* STEP 7 - INHERITANCE: Set on body, children inherit it */
+body {
+  color: #333333;
+  font-family: Arial, sans-serif;
+  border: 3px solid black; /* This will NOT be inherited, only body gets border */
+}
+
+/* STEP 7 - Headings inherit from body */
+h1, h2, p {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* STEP 2 & 3 - THREE RULES FIGHTING FOR SAME H1 */
+/* I predict: RED will win because ID is strongest */
+h1 {
+  color: blue; /* Element: 0,0,0,1 - weakest */
+}
+
+.heading {
+  color: green; /* Class: 0,0,1,0 - beats element */
+}
+
+#title {
+  color: red; /* ID: 0,1,0,0 - beats class and element, WINS */
+}
+
+/* STEP 4 - TWO RULES WITH SAME POWER */
+/* I predict: PURPLE wins because later rule wins when power is same */
+h2 {
+  color: blue;
+}
+h2 {
+  color: purple; /* This one wins, it's later */
+}
+
+/* STEP 6 - !important BEATS EVEN INLINE STYLE */
+/* Inline style is orange, but this purple !important wins */
+#title {
+  color: purple !important; /* Avoid using this in real work! */
+}
+
+/* STEP 9 - SPECIFICITY SCORES */
+h1 { color: blue; }      /* element: 0,0,0,1 */
+.heading { color: green; } /* class: 0,0,1,0 */
+#title { color: red; }   /* ID: 0,1,0,0 */
