@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Day 11 - Who Wins?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1 id="title" class="heading" style="color: orange;">Who Win?</h1>
+    <h2>Color challenge</h2>
+    <p>By the end of this challenge, we would know which color wins! This paragraph should inherit color from body.</p>
+  </div>
+</body>
+</html>
