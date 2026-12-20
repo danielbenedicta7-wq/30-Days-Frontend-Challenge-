@@ -1,0 +1,58 @@
+/* DAY 12 - COLORS IN 4 FORMATS */
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1a1a1a; /* HEX - dark text */
+  background-color: #f4f7fb; /* HEX - light background */
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: "Poppins", sans-serif; /* HEADING FONT */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: white; /* NAME FORMAT */
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #1758b7; /* HEX - main color */
+}
+
+/* HERO - BACKGROUND IMAGE */
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200");
+  background-size: cover;
+  background-position: center;
+  background-color: hsl(215, 78%, 40%); /* HSL - same as #1758b7, fallback if image fails */
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: rgb(255, 107, 53); /* RGB - accent orange */
+  font-weight: 600;
+}
+
+section {
+  background-color: white;
+  margin: 1rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.skills {
+  background-color: teal; /* NAME FORMAT - teal */
+  color: white;
+}
+.skills h2 {
+  color: white;
+}
