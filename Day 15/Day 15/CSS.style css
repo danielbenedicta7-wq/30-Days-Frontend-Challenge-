@@ -1,0 +1,239 @@
+/* Basic Reset & Smooth Scrolling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+/* Day 14 (Sticky) + Day 15 (Flexbox: brand left, ul links right) */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.navbar .brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.navbar a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+/* Day 15 Centered Hero */
+.cv-header.hero {
+  background-color: #e0f2fe;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #bae6fd;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 2.2rem;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.hero-content h3,
+.hero-content h4 {
+  font-weight: normal;
+  color: #334155;
+  margin-bottom: 0.25rem;
+}
+
+/* Day 14 Relative / Absolute Badge */
+.profile-card {
+  position: relative;
+  display: inline-block;
+  margin: 1.5rem 0;
+}
+
+.profile-card img {
+  display: block;
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.15);
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: -10px;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+  margin-top: 0.75rem;
+  text-align: left;
+  background-color: #ffffff;
+  padding: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+
+/* Main Content & Sections */
+.cv-main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.cv-section {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  scroll-margin-top: 75px; /* Keeps sticky navbar from covering section titles */
+}
+
+.cv-section h2,
+.cv-section h3 {
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+}
+
+.cv-section ul,
+.cv-section ol {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.cv-section li {
+  margin-bottom: 0.4rem;
+}
+
+/* Day 15 Step 6: Row of 3 responsive service cards */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.service-card {
+  flex: 1 1 220px;
+  background-color: #f1f5f9;
+  padding: 1.25rem;
+  border-radius: 8px;
+  border-top: 4px solid #0284c7;
+}
+
+.service-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Educational Background Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+}
+
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+thead th {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Footer */
+.cv-footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  margin-top: 2rem;
+}
+
+/* Day 14 Step 39: Fixed Back-to-Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #0284c7;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top:hover {
+  background-color: #0369a1;
+}
+
+/* Mobile Tweaks */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    gap: 0.75rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+}
