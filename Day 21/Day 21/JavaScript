@@ -1,0 +1,75 @@
+// ==========================================
+// Day 21 Challenge: Operators & Conditionals
+// ==========================================
+
+// --- Step 11: Arithmetic operators & shortcuts ---
+let coins = 10;
+console.log("Addition:", coins + 5);      // 15
+console.log("Subtraction:", coins - 3);   // 7
+console.log("Multiplication:", coins * 2);// 20
+console.log("Division:", coins / 2);      // 5
+console.log("Remainder:", coins % 3);     // 1
+
+coins += 5; // 15
+coins -= 4; // 11
+console.log("Coins after shortcuts:", coins);
+
+// --- Step 12: Comparison operators ---
+console.log("10 > 5:", 10 > 5);           // true
+console.log("10 < 5:", 10 < 5);           // false
+console.log("18 >= 18:", 18 >= 18);       // true
+console.log("17 <= 18:", 17 <= 18);       // true
+console.log("5 === 5:", 5 === 5);         // true
+console.log("5 !== 3:", 5 !== 3);         // true
+
+// --- Step 13: Voting checker ---
+const ageInput = prompt("Enter your age:");
+const age = Number(ageInput);
+
+if (ageInput === null || ageInput.trim() === "" || Number.isNaN(age)) {
+  console.log("Invalid age input.");
+} else if (age >= 18) {
+  console.log("You can vote.");
+} else {
+  console.log("You are too young to vote.");
+}
+
+// --- Step 14: Grade program ---
+const scoreInput = prompt("Enter your score (0-100):");
+const score = Number(scoreInput);
+
+if (
+  scoreInput === null ||
+  scoreInput.trim() === "" ||
+  Number.isNaN(score) ||
+  score < 0 ||
+  score > 100
+) {
+  console.log("Please enter a valid score between 0 and 100.");
+} else if (score >= 90) {
+  console.log("Grade A");
+} else if (score >= 80) {
+  console.log("Grade B");
+} else if (score >= 70) {
+  console.log("Grade C");
+} else if (score >= 60) {
+  console.log("Grade D");
+} else {
+  console.log("Grade F");
+}
+
+// --- Step 15: Logical operators (&&, ||, !) ---
+// 1. Login check with && (AND)
+const username = "admin";
+const password = "secret";
+const isLoggedIn = username === "admin" && password === "secret";
+console.log("Logged in:", isLoggedIn); // true
+
+// 2. Weekend check with || (OR)
+const day = "Saturday";
+const isWeekend = day === "Saturday" || day === "Sunday";
+console.log("Is weekend:", isWeekend); // true
+
+// 3. Flip a boolean with ! (NOT)
+const isBanned = false;
+console.log("Not banned:", !isBanned); // true
