@@ -1,0 +1,44 @@
+// 19. Create an array of five hobbies, print the first item and length
+const hobbies = ["reading", "singing and dancing", "coding", "internet surfing", "cooking"];
+console.log("First hobby:", hobbies[0]);
+console.log("Number of hobbies:", hobbies.length);
+
+// 20. Change the array: push, pop, and update by index
+hobbies.push("music");        // Add an item to the end
+const removed = hobbies.pop(); // Remove and return the last item ("music")
+console.log("Removed hobby:", removed);
+hobbies[1] = "singing and dancing";     // Change the second item ("football" -> "singing and dancing")
+console.log("Updated hobbies:", hobbies);
+
+// 21. Print numbers 1 to 10 with a for loop
+for (let i = 1; i <= 10; i++) {
+  console.log(i);
+}
+
+// 22. Times table of a chosen number (7 x 1 = 7 down to 7 x 12 = 84)
+const tableOf = 7;
+for (let i = 1; i <= 12; i++) {
+  console.log(`${tableOf} x ${i} = ${tableOf * i}`);
+}
+
+// 23. Print every hobby using for...of
+for (const hobby of hobbies) {
+  console.log(`I enjoy ${hobby}`);
+}
+
+// 24. Countdown from 5 to 1, then "Go!" using while
+let countdown = 5;
+while (countdown > 0) {
+  console.log(countdown);
+  countdown--; // Crucial so the loop eventually ends
+}
+console.log("Go!");
+
+// 25. Sum an array of numbers
+const numbers = [10, 20, 30, 40, 50];
+let total = 0;
+for (const num of numbers) {
+  total += num;
+}
+console.log("Total:", total);
+
