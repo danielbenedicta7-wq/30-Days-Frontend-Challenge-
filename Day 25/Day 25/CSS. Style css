@@ -1,0 +1,13 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: red;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px;
