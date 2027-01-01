@@ -1,0 +1,120 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTf-8">
+    <meta name="viewport" content="width=device-width initial scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Day 25 Challenge</title>
+
+  </head>
+    <body>
+<h1>My Events and Forms Handling</h1>
+
+<h2>Click Counter</h2>
+
+<h3 id="display">0</h3>
+
+<button id="addButton">Add</button>
+<button id="subtractButton">Subtract</button>
+<button id="resetButton">Reset</button>
+
+<h2>Live Name Preview</h2>
+
+<input type="text" id="nameInput" placeholder="Enter your name">
+
+<p id="preview">Hello, name!</p>
+
+<h2>Sign Up</h2>
+
+<form id="signupForm">
+
+<input type="text" name="name" placeholder="Enter your full name">
+
+<input type="email" name="email" placeholder="Enter your email">
+
+<button type="submit">Sign Up</button>
+
+</form>
+
+<p id="message"></p>
+      <script>
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    // CLICK COUNTER
+
+    let count = 0;
+
+    const display = document.getElementById("display");
+
+    document.getElementById("addButton").addEventListener("click", function() {
+        count++;
+        display.textContent = count;
+    });
+
+    document.getElementById("subtractButton").addEventListener("click", function() {
+        count--;
+        display.textContent = count;
+    });
+
+    document.getElementById("resetButton").addEventListener("click", function() {
+        count = 0;
+        display.textContent = count;
+    });
+
+
+    // LIVE NAME PREVIEW
+
+    const nameInput = document.getElementById("nameInput");
+
+    const preview = document.getElementById("preview");
+
+    nameInput.addEventListener("input", function() {
+
+        const name = nameInput.value.trim();
+
+        preview.textContent = name
+            ? "Hello, " + name + "!"
+            : "Hello, name!";
+
+    });
+
+
+    // SIGN-UP FORM
+
+    const form = document.getElementById("signupForm");
+
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const name = form.elements["name"].value.trim();
+
+        const email = form.elements["email"].value.trim();
+
+        if (name === "" || !email.includes("@")) {
+
+            message.textContent = "Please enter your name and a valid email.";
+
+            message.className = "error";
+
+        } else {
+
+            message.textContent = "Thank you, " + name + "! You are signed up.";
+
+            message.className = "success";
+
+            form.reset();
+
+        }
+
+    });
+
+});
+
+</script>
+
+    </body>
+</html>
