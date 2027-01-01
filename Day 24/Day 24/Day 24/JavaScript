@@ -1,0 +1,141 @@
+// ==========================================
+// DAY 24: DOM MANIPULATION IN JAVASCRIPT
+// ==========================================
+
+
+// TASK 37: SELECT HTML ELEMENTS
+
+const heading = document.querySelector("#heading");
+
+const paragraph = document.querySelector("#paragraph");
+
+const button = document.querySelector("#moodButton");
+
+const list = document.querySelector("#myList");
+
+const image = document.querySelector("#myImage");
+
+
+// TASK 38: CHANGE HEADING TEXT
+
+heading.textContent = "Hello from JavaScript!";
+
+
+// TASK 39: CHANGE STYLE DIRECTLY
+
+heading.style.color = "teal";
+
+
+// CREATE HIGHLIGHT CLASS
+
+heading.classList.add("highlight");
+
+
+// TASK 40: TOGGLE CSS CLASS
+
+paragraph.classList.toggle("highlight");
+
+paragraph.classList.toggle("highlight");
+
+
+// REMOVE CSS CLASS
+
+paragraph.classList.add("highlight");
+
+paragraph.classList.remove("highlight");
+
+
+// TASK 41: CHANGE IMAGE ATTRIBUTE
+
+image.setAttribute("alt", "My beautiful favourite picture");
+
+
+// TASK 42: CREATE A NEW HTML ELEMENT
+
+const item1 = document.createElement("li");
+
+item1.textContent = "I am learning JavaScript DOM Manipulation!";
+
+list.append(item1);
+
+
+// CREATE SECOND LIST ITEM
+
+const item2 = document.createElement("li");
+
+item2.textContent = "JavaScript makes websites interactive.";
+
+list.append(item2);
+
+
+// CREATE THIRD LIST ITEM
+
+const item3 = document.createElement("li");
+
+item3.textContent = "Practice makes progress.";
+
+list.append(item3);
+
+
+// TASK 43: BUILD A MOOD CHANGER
+
+const moods = [
+
+    {
+        text: "Today is a beautiful day!",
+        color: "#fff0f5"
+    },
+
+    {
+        text: "Keep learning and growing!",
+        color: "#e0ffff"
+    },
+
+    {
+        text: "Success starts with consistency!",
+        color: "#fffacd"
+    },
+
+    {
+        text: "Welcome to my JavaScript world!",
+        color: "#e6e6fa"
+    }
+
+];
+
+let currentMood = 0;
+
+
+// BUTTON CLICK FUNCTION
+
+button.addEventListener("click", function () {
+
+    heading.textContent = moods[currentMood].text;
+
+    document.body.style.backgroundColor =
+        moods[currentMood].color;
+
+    currentMood++;
+
+    if (currentMood >= moods.length) {
+
+        currentMood = 0;
+
+    }
+
+});
+
+
+// CONSOLE OUTPUT
+
+console.log("Day 24 DOM Manipulation completed!");
+
+console.log("Heading:", heading.textContent);
+
+console.log("Paragraph:", paragraph.textContent);
+
+console.log("Three list items created successfully!");
+
+console.log("Image attribute changed successfully!");
+
+console.log("Mood changer is ready!");
